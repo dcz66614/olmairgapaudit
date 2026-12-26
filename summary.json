@@ -1,0 +1,1485 @@
+{
+ "project": "P106R OlmAirgapAudit",
+ "phase": "Phase 2 census (Phase 1 pilot GO; census includes pilot operators)",
+ "generated_at": "2026-12-26T02:21:22.544278+00:00",
+ "spec": "SPEC_FREEZE.md Phase 1 freeze 2026-12-26T01:21:45Z + Phase 2 addendum 2026-12-26T01:31:05Z (post-pilot, pre-census-outcome)",
+ "tool_version": "1.0.0",
+ "seeds": {
+  "pilot_sampling": "20261226",
+  "bootstrap": "20261226",
+  "bootstrap_B": 10000,
+  "audit_selection": "20261226"
+ },
+ "official_basis": [
+  {
+   "title": "Using OLM on restricted networks (OKD 4.10)",
+   "url": "https://docs.okd.io/4.10/operators/admin/olm-restricted-networks.html",
+   "accessed": "2026-12-26"
+  },
+  {
+   "title": "ClusterServiceVersion API reference, relatedImages (OKD 4.11)",
+   "url": "https://docs.okd.io/4.11/rest_api/operatorhub_apis/clusterserviceversion-operators-coreos-com-v1alpha1.html",
+   "accessed": "2026-12-26"
+  }
+ ],
+ "pilot": {
+  "project": "P106R OlmAirgapAudit",
+  "phase": "Phase 1 pilot only (no census, no paper, no Drive upload)",
+  "generated_at": "2026-12-26T01:29:59.638781+00:00",
+  "spec": "SPEC_FREEZE.md (frozen 2026-12-26T01:21:45Z, before outcomes)",
+  "repos": {
+   "k8s": "k8s-operatorhub/community-operators@663b9fdd0d4e07ee4acad0e01dbd47859f2c8c7f",
+   "prod": "redhat-openshift-ecosystem/community-operators-prod@7ca8a2dbb58997adcaf2fe60c5810a831d31fceb"
+  },
+  "seed": "20261226 (per-repo random.Random('20261226:<repo>'), SRS n=100 from name-sorted frame)",
+  "official_basis": "OKD/Red Hat 'Using OLM on restricted networks' https://docs.okd.io/4.10/operators/admin/olm-restricted-networks.html",
+  "k8s": {
+   "frame_count": 487,
+   "frame_non_dir_entries": [
+    "OWNERS"
+   ],
+   "sampled": 100,
+   "eligible": 100,
+   "ineligible": 0,
+   "ineligible_reasons": {},
+   "eligibility_rate_pct": 100.0,
+   "projected_eligible": 487.0,
+   "classes": {
+    "A": 4,
+    "B": 3,
+    "AB": 80,
+    "clean": 13
+   },
+   "track_a": {
+    "k": 84,
+    "n": 100,
+    "pct": 84.0
+   },
+   "track_b": {
+    "k": 83,
+    "n": 100,
+    "pct": 83.0
+   },
+   "airgap_not_ready": {
+    "k": 87,
+    "n": 100,
+    "pct": 87.0
+   },
+   "providers_among_not_ready": 64,
+   "providers_among_eligible": 77,
+   "provider_missing_eligible": 0,
+   "created_parseable": 94,
+   "created_missing_or_unparseable": 6,
+   "created_missing_share_pct": 6.0,
+   "active_2025_2026": {
+    "k": 58,
+    "n": 94,
+    "pct": 61.7
+   },
+   "created_year_distribution": {
+    "2019": 7,
+    "2020": 6,
+    "2021": 8,
+    "2022": 2,
+    "2023": 5,
+    "2024": 8,
+    "2025": 6,
+    "2026": 52
+   },
+   "related_images_absent_eligible": 75,
+   "related_images_empty_eligible": 0,
+   "deployments_missing_eligible": 0,
+   "no_deployment_images_eligible": 0,
+   "csv_discovery": {
+    "manifests": 100
+   }
+  },
+  "prod": {
+   "frame_count": 358,
+   "frame_non_dir_entries": [],
+   "sampled": 100,
+   "eligible": 100,
+   "ineligible": 0,
+   "ineligible_reasons": {},
+   "eligibility_rate_pct": 100.0,
+   "projected_eligible": 358.0,
+   "classes": {
+    "A": 7,
+    "B": 4,
+    "AB": 72,
+    "clean": 17
+   },
+   "track_a": {
+    "k": 79,
+    "n": 100,
+    "pct": 79.0
+   },
+   "track_b": {
+    "k": 76,
+    "n": 100,
+    "pct": 76.0
+   },
+   "airgap_not_ready": {
+    "k": 83,
+    "n": 100,
+    "pct": 83.0
+   },
+   "providers_among_not_ready": 50,
+   "providers_among_eligible": 62,
+   "provider_missing_eligible": 0,
+   "created_parseable": 94,
+   "created_missing_or_unparseable": 6,
+   "created_missing_share_pct": 6.0,
+   "active_2025_2026": {
+    "k": 60,
+    "n": 94,
+    "pct": 63.83
+   },
+   "created_year_distribution": {
+    "2019": 8,
+    "2020": 1,
+    "2021": 8,
+    "2022": 7,
+    "2023": 1,
+    "2024": 9,
+    "2025": 8,
+    "2026": 52
+   },
+   "related_images_absent_eligible": 72,
+   "related_images_empty_eligible": 0,
+   "deployments_missing_eligible": 0,
+   "no_deployment_images_eligible": 0,
+   "csv_discovery": {
+    "manifests": 100
+   }
+  },
+  "manual_audit": {
+   "n": 20,
+   "agree": 20,
+   "k8s_cases": 10,
+   "prod_cases": 10,
+   "class_mix": {
+    "k8s": {
+     "AB": 3,
+     "A": 3,
+     "B": 2,
+     "clean": 2
+    },
+    "prod": {
+     "AB": 3,
+     "A": 3,
+     "B": 2,
+     "clean": 2
+    }
+   },
+   "notes_file": "manual_audit/pilot_audit.md",
+   "evidence_pack": "manual_audit/audit_evidence_pack.txt",
+   "selection_file": "manual_audit/audit_selection.json"
+  },
+  "gates": [
+   {
+    "id": "G1",
+    "rule": "k8s frame >= 200 AND projected eligible >= 200",
+    "observed": "frame=487, projected_eligible=487.0",
+    "pass": true
+   },
+   {
+    "id": "G2",
+    "rule": "airgap_not_ready >= 15% of eligible k8s pilot",
+    "observed": "87/100 = 87.0%",
+    "pass": true
+   },
+   {
+    "id": "G3",
+    "rule": "Track A >= 10% of eligible k8s pilot",
+    "observed": "84/100 = 84.0%",
+    "pass": true
+   },
+   {
+    "id": "G4",
+    "rule": "Track B >= 10% of eligible k8s pilot",
+    "observed": "83/100 = 83.0%",
+    "pass": true
+   },
+   {
+    "id": "G5",
+    "rule": ">= 20 distinct providers among airgap_not_ready k8s pilot",
+    "observed": "64 providers",
+    "pass": true
+   },
+   {
+    "id": "G6",
+    "rule": "2025-2026 active >= 10% of eligible k8s pilot with parseable createdAt",
+    "observed": "58/94 = 61.7% (missing/unparseable 6/100 = 6.0%)",
+    "pass": true
+   },
+   {
+    "id": "G7",
+    "rule": "manual audit agreement 20/20",
+    "observed": "20/20",
+    "pass": true
+   }
+  ],
+  "verdict": "GO",
+  "cache_manifest_entries": 602,
+  "pilot_rows_sha256": "df1093e562465ff2d0a2789ed14d8355b5948b5148127c432c69ceb4c32d32fe"
+ },
+ "pilot_overlap": "census includes all 200 pilot operators (100/repo); pilot is not independent confirmation",
+ "k8s": {
+  "repo": "k8s-operatorhub/community-operators",
+  "pinned_sha": "663b9fdd0d4e07ee4acad0e01dbd47859f2c8c7f",
+  "frame_count": 487,
+  "frame_non_dir_entries": [
+   "OWNERS"
+  ],
+  "frame_operators_sha256": "efc85c37fb9ed18d3b237589dc1e3e1a2343e2311c8da1a93d7d3b2a6d86db6a",
+  "eligible": 483,
+  "ineligible": 4,
+  "ineligible_reasons": {
+   "no_version_dir": 3,
+   "yaml_parse_error": 1
+  },
+  "error_operators": [
+   {
+    "operator": "ack-cognitoidentity-controller",
+    "reason": "no_version_dir",
+    "latest_version": null,
+    "csv_path": null
+   },
+   {
+    "operator": "ack-drs-controller",
+    "reason": "no_version_dir",
+    "latest_version": null,
+    "csv_path": null
+   },
+   {
+    "operator": "ack-ebs-controller",
+    "reason": "no_version_dir",
+    "latest_version": null,
+    "csv_path": null
+   },
+   {
+    "operator": "shipwright-operator",
+    "reason": "yaml_parse_error",
+    "latest_version": "0.18.0",
+    "csv_path": "operators/shipwright-operator/0.18.0/manifests/shipwright-operator.clusterserviceversion.yaml"
+   }
+  ],
+  "headline_airgap_not_ready": {
+   "k": 430,
+   "n": 483,
+   "pct": 89.03
+  },
+  "wilson95_superpopulation": {
+   "lo_pct": 85.93,
+   "hi_pct": 91.51
+  },
+  "provider_cluster_bootstrap95": {
+   "lo_pct": 84.01,
+   "hi_pct": 92.94,
+   "B": 10000,
+   "seed": "20261226:bootstrap:k8s:exact",
+   "clusters": 304
+  },
+  "leave_one_provider_out": {
+   "providers": 304,
+   "min": {
+    "provider": "Amazon, Inc.",
+    "dropped_n": 73,
+    "k": 357,
+    "n": 410,
+    "pct": 87.07
+   },
+   "max": {
+    "provider": "The CloudNativePG Contributors",
+    "dropped_n": 3,
+    "k": 430,
+    "n": 480,
+    "pct": 89.58
+   },
+   "range_pct": [
+    87.07,
+    89.58
+   ]
+  },
+  "manski_bounds_full_frame": {
+   "lower": {
+    "k": 430,
+    "n": 487,
+    "pct": 88.3
+   },
+   "upper": {
+    "k": 434,
+    "n": 487,
+    "pct": 89.12
+   },
+   "note": "lower counts every ineligible/error row clean; upper counts every such row not-ready"
+  },
+  "classes": {
+   "A": 16,
+   "B": 15,
+   "AB": 399,
+   "clean": 53
+  },
+  "class_shares": {
+   "A": {
+    "k": 16,
+    "n": 483,
+    "pct": 3.31
+   },
+   "B": {
+    "k": 15,
+    "n": 483,
+    "pct": 3.11
+   },
+   "AB": {
+    "k": 399,
+    "n": 483,
+    "pct": 82.61
+   },
+   "clean": {
+    "k": 53,
+    "n": 483,
+    "pct": 10.97
+   }
+  },
+  "track_a": {
+   "k": 415,
+   "n": 483,
+   "pct": 85.92
+  },
+  "track_b": {
+   "k": 414,
+   "n": 483,
+   "pct": 85.71
+  },
+  "related_images_absent": {
+   "k": 390,
+   "n": 483,
+   "pct": 80.75
+  },
+  "related_images_empty": {
+   "k": 0,
+   "n": 483,
+   "pct": 0.0
+  },
+  "related_images_present": {
+   "k": 93,
+   "n": 483,
+   "pct": 19.25
+  },
+  "deployments_missing": {
+   "k": 0,
+   "n": 483,
+   "pct": 0.0
+  },
+  "no_deployment_images": {
+   "k": 0,
+   "n": 483,
+   "pct": 0.0
+  },
+  "csv_discovery": {
+   "manifests": 483,
+   "version_dir_fallback": 1
+  },
+  "providers_distinct_eligible": 304,
+  "providers_distinct_among_not_ready": 263,
+  "provider_missing_eligible": 0,
+  "largest_provider": {
+   "name": "Amazon, Inc.",
+   "n": 73
+  },
+  "excluding_largest_provider": {
+   "k": 357,
+   "n": 410,
+   "pct": 87.07
+  },
+  "activity_subgroups_unweighted": {
+   "active_2025_2026": {
+    "k": 214,
+    "n": 257,
+    "pct": 83.27
+   },
+   "older_pre_2025": {
+    "k": 185,
+    "n": 193,
+    "pct": 95.85
+   },
+   "future_post_2026": {
+    "k": 0,
+    "n": 0,
+    "pct": null
+   },
+   "missing_or_unparseable": {
+    "k": 31,
+    "n": 33,
+    "pct": 93.94
+   },
+   "note": "unweighted census subgroups; createdAt is a maintainer-supplied proxy"
+  },
+  "created_year_distribution": {
+   "2014": 1,
+   "2018": 1,
+   "2019": 45,
+   "2020": 28,
+   "2021": 36,
+   "2022": 19,
+   "2023": 27,
+   "2024": 36,
+   "2025": 27,
+   "2026": 230
+  },
+  "provider_normalised_sensitivity": {
+   "distinct_providers": 291,
+   "largest_provider": {
+    "name": "amazon",
+    "n": 73
+   },
+   "leave_one_provider_out": {
+    "providers": 291,
+    "min": {
+     "provider": "amazon",
+     "dropped_n": 73,
+     "k": 357,
+     "n": 410,
+     "pct": 87.07
+    },
+    "max": {
+     "provider": "appscode",
+     "dropped_n": 4,
+     "k": 430,
+     "n": 479,
+     "pct": 89.77
+    },
+    "range_pct": [
+     87.07,
+     89.77
+    ]
+   },
+   "provider_cluster_bootstrap95": {
+    "lo_pct": 83.79,
+    "hi_pct": 92.98,
+    "B": 10000,
+    "seed": "20261226:bootstrap:k8s:normalised",
+    "clusters": 291
+   }
+  },
+  "strict_a_env_sensitivity": {
+   "strict_a": {
+    "k": 419,
+    "n": 483,
+    "pct": 86.75
+   },
+   "strict_not_ready": {
+    "k": 433,
+    "n": 483,
+    "pct": 89.65
+   },
+   "operators_with_env_images": {
+    "k": 88,
+    "n": 483,
+    "pct": 18.22
+   },
+   "note": "env-var image-like values counted as images that must appear in relatedImages; headline scope unchanged"
+  },
+  "malformed_entries_total": {
+   "deployment": 0,
+   "related": 0
+  }
+ },
+ "prod": {
+  "repo": "redhat-openshift-ecosystem/community-operators-prod",
+  "pinned_sha": "7ca8a2dbb58997adcaf2fe60c5810a831d31fceb",
+  "frame_count": 358,
+  "frame_non_dir_entries": [],
+  "frame_operators_sha256": "e58fd8484484b3f6ec24c4bf3cef04e749434c888046d58a27f2e0bcbf1ad333",
+  "eligible": 358,
+  "ineligible": 0,
+  "ineligible_reasons": {},
+  "error_operators": [],
+  "headline_airgap_not_ready": {
+   "k": 302,
+   "n": 358,
+   "pct": 84.36
+  },
+  "wilson95_superpopulation": {
+   "lo_pct": 80.23,
+   "hi_pct": 87.75
+  },
+  "provider_cluster_bootstrap95": {
+   "lo_pct": 73.18,
+   "hi_pct": 91.42,
+   "B": 10000,
+   "seed": "20261226:bootstrap:prod:exact",
+   "clusters": 189
+  },
+  "leave_one_provider_out": {
+   "providers": 189,
+   "min": {
+    "provider": "Amazon, Inc.",
+    "dropped_n": 73,
+    "k": 229,
+    "n": 285,
+    "pct": 80.35
+   },
+   "max": {
+    "provider": "Red Hat Community of Practice",
+    "dropped_n": 13,
+    "k": 302,
+    "n": 345,
+    "pct": 87.54
+   },
+   "range_pct": [
+    80.35,
+    87.54
+   ]
+  },
+  "manski_bounds_full_frame": {
+   "lower": {
+    "k": 302,
+    "n": 358,
+    "pct": 84.36
+   },
+   "upper": {
+    "k": 302,
+    "n": 358,
+    "pct": 84.36
+   },
+   "note": "lower counts every ineligible/error row clean; upper counts every such row not-ready"
+  },
+  "classes": {
+   "A": 16,
+   "B": 14,
+   "AB": 272,
+   "clean": 56
+  },
+  "class_shares": {
+   "A": {
+    "k": 16,
+    "n": 358,
+    "pct": 4.47
+   },
+   "B": {
+    "k": 14,
+    "n": 358,
+    "pct": 3.91
+   },
+   "AB": {
+    "k": 272,
+    "n": 358,
+    "pct": 75.98
+   },
+   "clean": {
+    "k": 56,
+    "n": 358,
+    "pct": 15.64
+   }
+  },
+  "track_a": {
+   "k": 288,
+   "n": 358,
+   "pct": 80.45
+  },
+  "track_b": {
+   "k": 286,
+   "n": 358,
+   "pct": 79.89
+  },
+  "related_images_absent": {
+   "k": 265,
+   "n": 358,
+   "pct": 74.02
+  },
+  "related_images_empty": {
+   "k": 0,
+   "n": 358,
+   "pct": 0.0
+  },
+  "related_images_present": {
+   "k": 93,
+   "n": 358,
+   "pct": 25.98
+  },
+  "deployments_missing": {
+   "k": 0,
+   "n": 358,
+   "pct": 0.0
+  },
+  "no_deployment_images": {
+   "k": 0,
+   "n": 358,
+   "pct": 0.0
+  },
+  "csv_discovery": {
+   "manifests": 358
+  },
+  "providers_distinct_eligible": 189,
+  "providers_distinct_among_not_ready": 154,
+  "provider_missing_eligible": 0,
+  "largest_provider": {
+   "name": "Amazon, Inc.",
+   "n": 73
+  },
+  "excluding_largest_provider": {
+   "k": 229,
+   "n": 285,
+   "pct": 80.35
+  },
+  "activity_subgroups_unweighted": {
+   "active_2025_2026": {
+    "k": 184,
+    "n": 223,
+    "pct": 82.51
+   },
+   "older_pre_2025": {
+    "k": 95,
+    "n": 109,
+    "pct": 87.16
+   },
+   "future_post_2026": {
+    "k": 0,
+    "n": 0,
+    "pct": null
+   },
+   "missing_or_unparseable": {
+    "k": 23,
+    "n": 26,
+    "pct": 88.46
+   },
+   "note": "unweighted census subgroups; createdAt is a maintainer-supplied proxy"
+  },
+  "created_year_distribution": {
+   "2019": 12,
+   "2020": 3,
+   "2021": 27,
+   "2022": 17,
+   "2023": 19,
+   "2024": 31,
+   "2025": 28,
+   "2026": 195
+  },
+  "provider_normalised_sensitivity": {
+   "distinct_providers": 180,
+   "largest_provider": {
+    "name": "amazon",
+    "n": 73
+   },
+   "leave_one_provider_out": {
+    "providers": 180,
+    "min": {
+     "provider": "amazon",
+     "dropped_n": 73,
+     "k": 229,
+     "n": 285,
+     "pct": 80.35
+    },
+    "max": {
+     "provider": "red hat community of practice",
+     "dropped_n": 13,
+     "k": 302,
+     "n": 345,
+     "pct": 87.54
+    },
+    "range_pct": [
+     80.35,
+     87.54
+    ]
+   },
+   "provider_cluster_bootstrap95": {
+    "lo_pct": 73.09,
+    "hi_pct": 91.7,
+    "B": 10000,
+    "seed": "20261226:bootstrap:prod:normalised",
+    "clusters": 180
+   }
+  },
+  "strict_a_env_sensitivity": {
+   "strict_a": {
+    "k": 290,
+    "n": 358,
+    "pct": 81.01
+   },
+   "strict_not_ready": {
+    "k": 302,
+    "n": 358,
+    "pct": 84.36
+   },
+   "operators_with_env_images": {
+    "k": 73,
+    "n": 358,
+    "pct": 20.39
+   },
+   "note": "env-var image-like values counted as images that must appear in relatedImages; headline scope unchanged"
+  },
+  "malformed_entries_total": {
+   "deployment": 0,
+   "related": 0
+  }
+ },
+ "cross_repo_overlap": {
+  "unique_operators": 578,
+  "in_both_catalogues": 267,
+  "k8s_only": 220,
+  "prod_only": 91,
+  "both_same_latest_version": 219,
+  "both_identical_csv_sha256": 162,
+  "both_same_class": 258,
+  "note": "267 of 578 unique operator names appear in both catalogues; 162 have byte-identical latest CSVs. Catalogues reported side by side, never pooled; overlap means prod is not independent confirmation of k8s. Audit 80 cases cover 73 unique operators (7 operators audited in both catalogues)."
+ },
+ "manual_audit_main": {
+  "n": 80,
+  "agree": 80,
+  "k8s_cases": 40,
+  "prod_cases": 40,
+  "class_mix": {
+   "k8s:A": 9,
+   "k8s:AB": 9,
+   "k8s:B": 9,
+   "k8s:clean": 9,
+   "k8s:no_version_dir": 3,
+   "k8s:yaml_parse_error": 1,
+   "prod:A": 10,
+   "prod:AB": 10,
+   "prod:B": 10,
+   "prod:clean": 10
+  },
+  "selection": "deterministic seed 20261226, stratified AB/A/B/clean + all error cases, 40/repo",
+  "notes_file": "manual_audit/main_audit.md",
+  "evidence_pack": "manual_audit/audit_pack_main/",
+  "cases": [
+   {
+    "repo": "k8s",
+    "operator": "ack-cognitoidentity-controller",
+    "latest_version": null,
+    "auditor_class": "no_version_dir",
+    "classifier_class": "no_version_dir",
+    "agree": true,
+    "pack_file": null
+   },
+   {
+    "repo": "k8s",
+    "operator": "ack-drs-controller",
+    "latest_version": null,
+    "auditor_class": "no_version_dir",
+    "classifier_class": "no_version_dir",
+    "agree": true,
+    "pack_file": null
+   },
+   {
+    "repo": "k8s",
+    "operator": "ack-ebs-controller",
+    "latest_version": null,
+    "auditor_class": "no_version_dir",
+    "classifier_class": "no_version_dir",
+    "agree": true,
+    "pack_file": null
+   },
+   {
+    "repo": "k8s",
+    "operator": "shipwright-operator",
+    "latest_version": "0.18.0",
+    "auditor_class": "yaml_parse_error",
+    "classifier_class": "yaml_parse_error",
+    "agree": true,
+    "pack_file": "k8s__shipwright-operator__0.18.0.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "debezium-operator",
+    "latest_version": "3.0.4-final",
+    "auditor_class": "AB",
+    "classifier_class": "AB",
+    "agree": true,
+    "pack_file": "k8s__debezium-operator__3.0.4-final.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "ibm-spectrum-scale-csi-operator",
+    "latest_version": "2.6.0",
+    "auditor_class": "A",
+    "classifier_class": "A",
+    "agree": true,
+    "pack_file": "k8s__ibm-spectrum-scale-csi-operator__2.6.0.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "hpe-ezmeral-csi-operator",
+    "latest_version": "1.0.20",
+    "auditor_class": "B",
+    "classifier_class": "B",
+    "agree": true,
+    "pack_file": "k8s__hpe-ezmeral-csi-operator__1.0.20.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "attune",
+    "latest_version": "0.1.42",
+    "auditor_class": "clean",
+    "classifier_class": "clean",
+    "agree": true,
+    "pack_file": "k8s__attune__0.1.42.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "t8c",
+    "latest_version": "42.10.0",
+    "auditor_class": "AB",
+    "classifier_class": "AB",
+    "agree": true,
+    "pack_file": "k8s__t8c__42.10.0.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "nfs-provisioner-operator",
+    "latest_version": "0.0.10",
+    "auditor_class": "A",
+    "classifier_class": "A",
+    "agree": true,
+    "pack_file": "k8s__nfs-provisioner-operator__0.0.10.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "dash0-operator",
+    "latest_version": "0.165.0",
+    "auditor_class": "B",
+    "classifier_class": "B",
+    "agree": true,
+    "pack_file": "k8s__dash0-operator__0.165.0.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "mongodb-kubernetes",
+    "latest_version": "1.17.0",
+    "auditor_class": "clean",
+    "classifier_class": "clean",
+    "agree": true,
+    "pack_file": "k8s__mongodb-kubernetes__1.17.0.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "composable-operator",
+    "latest_version": "0.1.3",
+    "auditor_class": "AB",
+    "classifier_class": "AB",
+    "agree": true,
+    "pack_file": "k8s__composable-operator__0.1.3.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "kubezap",
+    "latest_version": "0.2.1",
+    "auditor_class": "A",
+    "classifier_class": "A",
+    "agree": true,
+    "pack_file": "k8s__kubezap__0.2.1.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "clever-operator",
+    "latest_version": "0.5.5",
+    "auditor_class": "B",
+    "classifier_class": "B",
+    "agree": true,
+    "pack_file": "k8s__clever-operator__0.5.5.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "hankoshell-operator",
+    "latest_version": "1.2.4",
+    "auditor_class": "clean",
+    "classifier_class": "clean",
+    "agree": true,
+    "pack_file": "k8s__hankoshell-operator__1.2.4.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "ack-lambda-controller",
+    "latest_version": "1.21.0",
+    "auditor_class": "AB",
+    "classifier_class": "AB",
+    "agree": true,
+    "pack_file": "k8s__ack-lambda-controller__1.21.0.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "ndb-operator",
+    "latest_version": "1.10.0",
+    "auditor_class": "A",
+    "classifier_class": "A",
+    "agree": true,
+    "pack_file": "k8s__ndb-operator__1.10.0.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "apollo-operator",
+    "latest_version": "1.0.1",
+    "auditor_class": "B",
+    "classifier_class": "B",
+    "agree": true,
+    "pack_file": "k8s__apollo-operator__1.0.1.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "openeverest",
+    "latest_version": "2.0.0-alpha.1",
+    "auditor_class": "clean",
+    "classifier_class": "clean",
+    "agree": true,
+    "pack_file": "k8s__openeverest__2.0.0-alpha.1.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "ack-ec2-controller",
+    "latest_version": "1.28.0",
+    "auditor_class": "AB",
+    "classifier_class": "AB",
+    "agree": true,
+    "pack_file": "k8s__ack-ec2-controller__1.28.0.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "pcc-operator",
+    "latest_version": "0.2.0",
+    "auditor_class": "A",
+    "classifier_class": "A",
+    "agree": true,
+    "pack_file": "k8s__pcc-operator__0.2.0.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "hermes-operator",
+    "latest_version": "0.2.0",
+    "auditor_class": "B",
+    "classifier_class": "B",
+    "agree": true,
+    "pack_file": "k8s__hermes-operator__0.2.0.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "gitlab-operator-kubernetes",
+    "latest_version": "3.7.0",
+    "auditor_class": "clean",
+    "classifier_class": "clean",
+    "agree": true,
+    "pack_file": "k8s__gitlab-operator-kubernetes__3.7.0.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "sematext",
+    "latest_version": "1.0.46",
+    "auditor_class": "AB",
+    "classifier_class": "AB",
+    "agree": true,
+    "pack_file": "k8s__sematext__1.0.46.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "external-secrets-operator",
+    "latest_version": "0.11.0",
+    "auditor_class": "A",
+    "classifier_class": "A",
+    "agree": true,
+    "pack_file": "k8s__external-secrets-operator__0.11.0.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "openclaw-operator",
+    "latest_version": "0.40.0",
+    "auditor_class": "B",
+    "classifier_class": "B",
+    "agree": true,
+    "pack_file": "k8s__openclaw-operator__0.40.0.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "strimzi-kafka-operator",
+    "latest_version": "1.4.0-0",
+    "auditor_class": "clean",
+    "classifier_class": "clean",
+    "agree": true,
+    "pack_file": "k8s__strimzi-kafka-operator__1.4.0-0.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "deployment-validation-operator",
+    "latest_version": "0.7.12",
+    "auditor_class": "AB",
+    "classifier_class": "AB",
+    "agree": true,
+    "pack_file": "k8s__deployment-validation-operator__0.7.12.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "project-quay-container-security-operator",
+    "latest_version": "1.0.6",
+    "auditor_class": "A",
+    "classifier_class": "A",
+    "agree": true,
+    "pack_file": "k8s__project-quay-container-security-operator__1.0.6.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "ibm-block-csi-operator-community",
+    "latest_version": "1.14.1",
+    "auditor_class": "B",
+    "classifier_class": "B",
+    "agree": true,
+    "pack_file": "k8s__ibm-block-csi-operator-community__1.14.1.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "community-kubevirt-hyperconverged",
+    "latest_version": "1.19.1",
+    "auditor_class": "clean",
+    "classifier_class": "clean",
+    "agree": true,
+    "pack_file": "k8s__community-kubevirt-hyperconverged__1.19.1.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "node-maintenance-operator",
+    "latest_version": "0.21.1",
+    "auditor_class": "AB",
+    "classifier_class": "AB",
+    "agree": true,
+    "pack_file": "k8s__node-maintenance-operator__0.21.1.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "etcd",
+    "latest_version": "0.9.4",
+    "auditor_class": "A",
+    "classifier_class": "A",
+    "agree": true,
+    "pack_file": "k8s__etcd__0.9.4.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "sosivio",
+    "latest_version": "2.1.0-158",
+    "auditor_class": "B",
+    "classifier_class": "B",
+    "agree": true,
+    "pack_file": "k8s__sosivio__2.1.0-158.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "kubedb-installer",
+    "latest_version": "2026.11.15",
+    "auditor_class": "clean",
+    "classifier_class": "clean",
+    "agree": true,
+    "pack_file": "k8s__kubedb-installer__2026.11.15.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "apicurio-api-controller",
+    "latest_version": "0.0.1",
+    "auditor_class": "AB",
+    "classifier_class": "AB",
+    "agree": true,
+    "pack_file": "k8s__apicurio-api-controller__0.0.1.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "argocd-operator",
+    "latest_version": "0.19.0",
+    "auditor_class": "A",
+    "classifier_class": "A",
+    "agree": true,
+    "pack_file": "k8s__argocd-operator__0.19.0.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "elastic-cloud-eck",
+    "latest_version": "3.6.0",
+    "auditor_class": "B",
+    "classifier_class": "B",
+    "agree": true,
+    "pack_file": "k8s__elastic-cloud-eck__3.6.0.yaml"
+   },
+   {
+    "repo": "k8s",
+    "operator": "instana-agent-operator",
+    "latest_version": "2.2.25",
+    "auditor_class": "clean",
+    "classifier_class": "clean",
+    "agree": true,
+    "pack_file": "k8s__instana-agent-operator__2.2.25.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "move2kube-operator",
+    "latest_version": "0.3.15",
+    "auditor_class": "AB",
+    "classifier_class": "AB",
+    "agree": true,
+    "pack_file": "prod__move2kube-operator__0.3.15.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "flux-operator",
+    "latest_version": "0.65.0",
+    "auditor_class": "A",
+    "classifier_class": "A",
+    "agree": true,
+    "pack_file": "prod__flux-operator__0.65.0.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "shiftwise-operator",
+    "latest_version": "1.0.14",
+    "auditor_class": "B",
+    "classifier_class": "B",
+    "agree": true,
+    "pack_file": "prod__shiftwise-operator__1.0.14.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "shellwarden-operator",
+    "latest_version": "0.1.3",
+    "auditor_class": "clean",
+    "classifier_class": "clean",
+    "agree": true,
+    "pack_file": "prod__shellwarden-operator__0.1.3.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "sap-commerce-operator",
+    "latest_version": "0.0.4",
+    "auditor_class": "AB",
+    "classifier_class": "AB",
+    "agree": true,
+    "pack_file": "prod__sap-commerce-operator__0.0.4.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "external-secrets-operator",
+    "latest_version": "0.11.0",
+    "auditor_class": "A",
+    "classifier_class": "A",
+    "agree": true,
+    "pack_file": "prod__external-secrets-operator__0.11.0.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "mirror-operator",
+    "latest_version": "0.1.9",
+    "auditor_class": "B",
+    "classifier_class": "B",
+    "agree": true,
+    "pack_file": "prod__mirror-operator__0.1.9.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "dotvirt-operator",
+    "latest_version": "0.2.6",
+    "auditor_class": "clean",
+    "classifier_class": "clean",
+    "agree": true,
+    "pack_file": "prod__dotvirt-operator__0.2.6.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "aerospike-kubernetes-operator",
+    "latest_version": "4.7.0",
+    "auditor_class": "AB",
+    "classifier_class": "AB",
+    "agree": true,
+    "pack_file": "prod__aerospike-kubernetes-operator__4.7.0.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "etcd",
+    "latest_version": "0.9.4",
+    "auditor_class": "A",
+    "classifier_class": "A",
+    "agree": true,
+    "pack_file": "prod__etcd__0.9.4.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "kubebrowser",
+    "latest_version": "0.1.1",
+    "auditor_class": "B",
+    "classifier_class": "B",
+    "agree": true,
+    "pack_file": "prod__kubebrowser__0.1.1.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "ruptura-operator",
+    "latest_version": "1.4.12",
+    "auditor_class": "clean",
+    "classifier_class": "clean",
+    "agree": true,
+    "pack_file": "prod__ruptura-operator__1.4.12.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "airflow-helm-operator",
+    "latest_version": "0.0.1",
+    "auditor_class": "AB",
+    "classifier_class": "AB",
+    "agree": true,
+    "pack_file": "prod__airflow-helm-operator__0.0.1.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "ibm-spectrum-scale-csi-operator",
+    "latest_version": "2.6.0",
+    "auditor_class": "A",
+    "classifier_class": "A",
+    "agree": true,
+    "pack_file": "prod__ibm-spectrum-scale-csi-operator__2.6.0.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "dx-delivery-operator",
+    "latest_version": "0.17.3",
+    "auditor_class": "B",
+    "classifier_class": "B",
+    "agree": true,
+    "pack_file": "prod__dx-delivery-operator__0.17.3.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "alloydb-omni-operator",
+    "latest_version": "1.9.0",
+    "auditor_class": "clean",
+    "classifier_class": "clean",
+    "agree": true,
+    "pack_file": "prod__alloydb-omni-operator__1.9.0.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "jumpstarter-operator",
+    "latest_version": "0.10.0-rc.4",
+    "auditor_class": "AB",
+    "classifier_class": "AB",
+    "agree": true,
+    "pack_file": "prod__jumpstarter-operator__0.10.0-rc.4.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "kubernaut-operator",
+    "latest_version": "1.5.12",
+    "auditor_class": "A",
+    "classifier_class": "A",
+    "agree": true,
+    "pack_file": "prod__kubernaut-operator__1.5.12.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "sosivio",
+    "latest_version": "2.1.0-158",
+    "auditor_class": "B",
+    "classifier_class": "B",
+    "agree": true,
+    "pack_file": "prod__sosivio__2.1.0-158.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "strimzi-kafka-operator",
+    "latest_version": "1.4.0-0",
+    "auditor_class": "clean",
+    "classifier_class": "clean",
+    "agree": true,
+    "pack_file": "prod__strimzi-kafka-operator__1.4.0-0.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "sailoperator",
+    "latest_version": "3.0.0-dp1",
+    "auditor_class": "AB",
+    "classifier_class": "AB",
+    "agree": true,
+    "pack_file": "prod__sailoperator__3.0.0-dp1.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "stolostron-engine",
+    "latest_version": "0.8.2",
+    "auditor_class": "A",
+    "classifier_class": "A",
+    "agree": true,
+    "pack_file": "prod__stolostron-engine__0.8.2.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "dash0-operator",
+    "latest_version": "0.167.0",
+    "auditor_class": "B",
+    "classifier_class": "B",
+    "agree": true,
+    "pack_file": "prod__dash0-operator__0.167.0.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "victoriametrics-operator",
+    "latest_version": "0.76.0",
+    "auditor_class": "clean",
+    "classifier_class": "clean",
+    "agree": true,
+    "pack_file": "prod__victoriametrics-operator__0.76.0.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "ack-opensearchserverless-controller",
+    "latest_version": "1.8.0",
+    "auditor_class": "AB",
+    "classifier_class": "AB",
+    "agree": true,
+    "pack_file": "prod__ack-opensearchserverless-controller__1.8.0.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "ndb-operator",
+    "latest_version": "1.10.0",
+    "auditor_class": "A",
+    "classifier_class": "A",
+    "agree": true,
+    "pack_file": "prod__ndb-operator__1.10.0.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "aibom-operator",
+    "latest_version": "1.5.0",
+    "auditor_class": "B",
+    "classifier_class": "B",
+    "agree": true,
+    "pack_file": "prod__aibom-operator__1.5.0.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "envoy-gateway-operator",
+    "latest_version": "0.1.1",
+    "auditor_class": "clean",
+    "classifier_class": "clean",
+    "agree": true,
+    "pack_file": "prod__envoy-gateway-operator__0.1.1.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "kepler-operator",
+    "latest_version": "0.25.0",
+    "auditor_class": "AB",
+    "classifier_class": "AB",
+    "agree": true,
+    "pack_file": "prod__kepler-operator__0.25.0.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "konveyor-operator",
+    "latest_version": "0.11.1",
+    "auditor_class": "A",
+    "classifier_class": "A",
+    "agree": true,
+    "pack_file": "prod__konveyor-operator__0.11.1.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "openshift-integration-operator",
+    "latest_version": "0.9.1",
+    "auditor_class": "B",
+    "classifier_class": "B",
+    "agree": true,
+    "pack_file": "prod__openshift-integration-operator__0.9.1.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "simplyblock-operator",
+    "latest_version": "26.3.0",
+    "auditor_class": "clean",
+    "classifier_class": "clean",
+    "agree": true,
+    "pack_file": "prod__simplyblock-operator__26.3.0.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "rabbitmq-single-active-consumer-operator",
+    "latest_version": "0.2.2",
+    "auditor_class": "AB",
+    "classifier_class": "AB",
+    "agree": true,
+    "pack_file": "prod__rabbitmq-single-active-consumer-operator__0.2.2.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "headscale-operator",
+    "latest_version": "0.1.1",
+    "auditor_class": "A",
+    "classifier_class": "A",
+    "agree": true,
+    "pack_file": "prod__headscale-operator__0.1.1.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "file-integrity-console-plugin",
+    "latest_version": "0.4.1",
+    "auditor_class": "B",
+    "classifier_class": "B",
+    "agree": true,
+    "pack_file": "prod__file-integrity-console-plugin__0.4.1.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "stackgres-community",
+    "latest_version": "1.19.8",
+    "auditor_class": "clean",
+    "classifier_class": "clean",
+    "agree": true,
+    "pack_file": "prod__stackgres-community__1.19.8.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "ack-cognitoidentityprovider-controller",
+    "latest_version": "1.11.0",
+    "auditor_class": "AB",
+    "classifier_class": "AB",
+    "agree": true,
+    "pack_file": "prod__ack-cognitoidentityprovider-controller__1.11.0.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "stolostron",
+    "latest_version": "0.8.2",
+    "auditor_class": "A",
+    "classifier_class": "A",
+    "agree": true,
+    "pack_file": "prod__stolostron__0.8.2.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "coherence-operator",
+    "latest_version": "3.5.7",
+    "auditor_class": "B",
+    "classifier_class": "B",
+    "agree": true,
+    "pack_file": "prod__coherence-operator__3.5.7.yaml"
+   },
+   {
+    "repo": "prod",
+    "operator": "koku-metrics-operator",
+    "latest_version": "4.6.0",
+    "auditor_class": "clean",
+    "classifier_class": "clean",
+    "agree": true,
+    "pack_file": "prod__koku-metrics-operator__4.6.0.yaml"
+   }
+  ]
+ },
+ "cache_manifest_entries": 2532,
+ "main_records_sha256": "c0ee410d1f01fb57bc740fb5b70813cce217d33124251145fe0fcf0d0b25db5e",
+ "main_records_rows": 845,
+ "tests": {
+  "passed": 51,
+  "command": "PYTHONPATH=.venv-tools:src python3 -m pytest tests -q",
+  "result": "51 passed"
+ },
+ "verify": {
+  "result": "VERIFY ALL PASS",
+  "checks_passed": 53,
+  "command": "python3 verify_all.py"
+ }
+}

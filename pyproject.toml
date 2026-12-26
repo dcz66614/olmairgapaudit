@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "olmairgap-audit"
+version = "1.0.0"
+description = "Static airgap-readiness audit of OLM operator ClusterServiceVersions (relatedImages completeness and digest pinning)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = ["PyYAML>=6"]
+
+[project.scripts]
+olmairgap-audit = "olmairgap_audit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,202 @@
+{
+ "project": "P106R OlmAirgapAudit",
+ "phase": "Phase 1 pilot only (no census, no paper, no Drive upload)",
+ "generated_at": "2026-12-26T01:29:59.638781+00:00",
+ "spec": "SPEC_FREEZE.md (frozen 2026-12-26T01:21:45Z, before outcomes)",
+ "repos": {
+  "k8s": "k8s-operatorhub/community-operators@663b9fdd0d4e07ee4acad0e01dbd47859f2c8c7f",
+  "prod": "redhat-openshift-ecosystem/community-operators-prod@7ca8a2dbb58997adcaf2fe60c5810a831d31fceb"
+ },
+ "seed": "20261226 (per-repo random.Random('20261226:<repo>'), SRS n=100 from name-sorted frame)",
+ "official_basis": "OKD/Red Hat 'Using OLM on restricted networks' https://docs.okd.io/4.10/operators/admin/olm-restricted-networks.html",
+ "k8s": {
+  "frame_count": 487,
+  "frame_non_dir_entries": [
+   "OWNERS"
+  ],
+  "sampled": 100,
+  "eligible": 100,
+  "ineligible": 0,
+  "ineligible_reasons": {},
+  "eligibility_rate_pct": 100.0,
+  "projected_eligible": 487.0,
+  "classes": {
+   "A": 4,
+   "B": 3,
+   "AB": 80,
+   "clean": 13
+  },
+  "track_a": {
+   "k": 84,
+   "n": 100,
+   "pct": 84.0
+  },
+  "track_b": {
+   "k": 83,
+   "n": 100,
+   "pct": 83.0
+  },
+  "airgap_not_ready": {
+   "k": 87,
+   "n": 100,
+   "pct": 87.0
+  },
+  "providers_among_not_ready": 64,
+  "providers_among_eligible": 77,
+  "provider_missing_eligible": 0,
+  "created_parseable": 94,
+  "created_missing_or_unparseable": 6,
+  "created_missing_share_pct": 6.0,
+  "active_2025_2026": {
+   "k": 58,
+   "n": 94,
+   "pct": 61.7
+  },
+  "created_year_distribution": {
+   "2019": 7,
+   "2020": 6,
+   "2021": 8,
+   "2022": 2,
+   "2023": 5,
+   "2024": 8,
+   "2025": 6,
+   "2026": 52
+  },
+  "related_images_absent_eligible": 75,
+  "related_images_empty_eligible": 0,
+  "deployments_missing_eligible": 0,
+  "no_deployment_images_eligible": 0,
+  "csv_discovery": {
+   "manifests": 100
+  }
+ },
+ "prod": {
+  "frame_count": 358,
+  "frame_non_dir_entries": [],
+  "sampled": 100,
+  "eligible": 100,
+  "ineligible": 0,
+  "ineligible_reasons": {},
+  "eligibility_rate_pct": 100.0,
+  "projected_eligible": 358.0,
+  "classes": {
+   "A": 7,
+   "B": 4,
+   "AB": 72,
+   "clean": 17
+  },
+  "track_a": {
+   "k": 79,
+   "n": 100,
+   "pct": 79.0
+  },
+  "track_b": {
+   "k": 76,
+   "n": 100,
+   "pct": 76.0
+  },
+  "airgap_not_ready": {
+   "k": 83,
+   "n": 100,
+   "pct": 83.0
+  },
+  "providers_among_not_ready": 50,
+  "providers_among_eligible": 62,
+  "provider_missing_eligible": 0,
+  "created_parseable": 94,
+  "created_missing_or_unparseable": 6,
+  "created_missing_share_pct": 6.0,
+  "active_2025_2026": {
+   "k": 60,
+   "n": 94,
+   "pct": 63.83
+  },
+  "created_year_distribution": {
+   "2019": 8,
+   "2020": 1,
+   "2021": 8,
+   "2022": 7,
+   "2023": 1,
+   "2024": 9,
+   "2025": 8,
+   "2026": 52
+  },
+  "related_images_absent_eligible": 72,
+  "related_images_empty_eligible": 0,
+  "deployments_missing_eligible": 0,
+  "no_deployment_images_eligible": 0,
+  "csv_discovery": {
+   "manifests": 100
+  }
+ },
+ "manual_audit": {
+  "n": 20,
+  "agree": 20,
+  "k8s_cases": 10,
+  "prod_cases": 10,
+  "class_mix": {
+   "k8s": {
+    "AB": 3,
+    "A": 3,
+    "B": 2,
+    "clean": 2
+   },
+   "prod": {
+    "AB": 3,
+    "A": 3,
+    "B": 2,
+    "clean": 2
+   }
+  },
+  "notes_file": "manual_audit/pilot_audit.md",
+  "evidence_pack": "manual_audit/audit_evidence_pack.txt",
+  "selection_file": "manual_audit/audit_selection.json"
+ },
+ "gates": [
+  {
+   "id": "G1",
+   "rule": "k8s frame >= 200 AND projected eligible >= 200",
+   "observed": "frame=487, projected_eligible=487.0",
+   "pass": true
+  },
+  {
+   "id": "G2",
+   "rule": "airgap_not_ready >= 15% of eligible k8s pilot",
+   "observed": "87/100 = 87.0%",
+   "pass": true
+  },
+  {
+   "id": "G3",
+   "rule": "Track A >= 10% of eligible k8s pilot",
+   "observed": "84/100 = 84.0%",
+   "pass": true
+  },
+  {
+   "id": "G4",
+   "rule": "Track B >= 10% of eligible k8s pilot",
+   "observed": "83/100 = 83.0%",
+   "pass": true
+  },
+  {
+   "id": "G5",
+   "rule": ">= 20 distinct providers among airgap_not_ready k8s pilot",
+   "observed": "64 providers",
+   "pass": true
+  },
+  {
+   "id": "G6",
+   "rule": "2025-2026 active >= 10% of eligible k8s pilot with parseable createdAt",
+   "observed": "58/94 = 61.7% (missing/unparseable 6/100 = 6.0%)",
+   "pass": true
+  },
+  {
+   "id": "G7",
+   "rule": "manual audit agreement 20/20",
+   "observed": "20/20",
+   "pass": true
+  }
+ ],
+ "verdict": "GO",
+ "cache_manifest_entries": 602,
+ "pilot_rows_sha256": "df1093e562465ff2d0a2789ed14d8355b5948b5148127c432c69ceb4c32d32fe"
+}

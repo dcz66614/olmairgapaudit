@@ -1,0 +1,743 @@
+{
+ "n": 80,
+ "agree": 80,
+ "k8s_cases": 40,
+ "prod_cases": 40,
+ "class_mix": {
+  "k8s:A": 9,
+  "k8s:AB": 9,
+  "k8s:B": 9,
+  "k8s:clean": 9,
+  "k8s:no_version_dir": 3,
+  "k8s:yaml_parse_error": 1,
+  "prod:A": 10,
+  "prod:AB": 10,
+  "prod:B": 10,
+  "prod:clean": 10
+ },
+ "selection": "deterministic seed 20261226, stratified AB/A/B/clean + all error cases, 40/repo",
+ "notes_file": "manual_audit/main_audit.md",
+ "evidence_pack": "manual_audit/audit_pack_main/",
+ "cases": [
+  {
+   "repo": "k8s",
+   "operator": "ack-cognitoidentity-controller",
+   "latest_version": null,
+   "auditor_class": "no_version_dir",
+   "classifier_class": "no_version_dir",
+   "agree": true,
+   "pack_file": null
+  },
+  {
+   "repo": "k8s",
+   "operator": "ack-drs-controller",
+   "latest_version": null,
+   "auditor_class": "no_version_dir",
+   "classifier_class": "no_version_dir",
+   "agree": true,
+   "pack_file": null
+  },
+  {
+   "repo": "k8s",
+   "operator": "ack-ebs-controller",
+   "latest_version": null,
+   "auditor_class": "no_version_dir",
+   "classifier_class": "no_version_dir",
+   "agree": true,
+   "pack_file": null
+  },
+  {
+   "repo": "k8s",
+   "operator": "shipwright-operator",
+   "latest_version": "0.18.0",
+   "auditor_class": "yaml_parse_error",
+   "classifier_class": "yaml_parse_error",
+   "agree": true,
+   "pack_file": "k8s__shipwright-operator__0.18.0.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "debezium-operator",
+   "latest_version": "3.0.4-final",
+   "auditor_class": "AB",
+   "classifier_class": "AB",
+   "agree": true,
+   "pack_file": "k8s__debezium-operator__3.0.4-final.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "ibm-spectrum-scale-csi-operator",
+   "latest_version": "2.6.0",
+   "auditor_class": "A",
+   "classifier_class": "A",
+   "agree": true,
+   "pack_file": "k8s__ibm-spectrum-scale-csi-operator__2.6.0.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "hpe-ezmeral-csi-operator",
+   "latest_version": "1.0.20",
+   "auditor_class": "B",
+   "classifier_class": "B",
+   "agree": true,
+   "pack_file": "k8s__hpe-ezmeral-csi-operator__1.0.20.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "attune",
+   "latest_version": "0.1.42",
+   "auditor_class": "clean",
+   "classifier_class": "clean",
+   "agree": true,
+   "pack_file": "k8s__attune__0.1.42.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "t8c",
+   "latest_version": "42.10.0",
+   "auditor_class": "AB",
+   "classifier_class": "AB",
+   "agree": true,
+   "pack_file": "k8s__t8c__42.10.0.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "nfs-provisioner-operator",
+   "latest_version": "0.0.10",
+   "auditor_class": "A",
+   "classifier_class": "A",
+   "agree": true,
+   "pack_file": "k8s__nfs-provisioner-operator__0.0.10.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "dash0-operator",
+   "latest_version": "0.165.0",
+   "auditor_class": "B",
+   "classifier_class": "B",
+   "agree": true,
+   "pack_file": "k8s__dash0-operator__0.165.0.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "mongodb-kubernetes",
+   "latest_version": "1.17.0",
+   "auditor_class": "clean",
+   "classifier_class": "clean",
+   "agree": true,
+   "pack_file": "k8s__mongodb-kubernetes__1.17.0.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "composable-operator",
+   "latest_version": "0.1.3",
+   "auditor_class": "AB",
+   "classifier_class": "AB",
+   "agree": true,
+   "pack_file": "k8s__composable-operator__0.1.3.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "kubezap",
+   "latest_version": "0.2.1",
+   "auditor_class": "A",
+   "classifier_class": "A",
+   "agree": true,
+   "pack_file": "k8s__kubezap__0.2.1.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "clever-operator",
+   "latest_version": "0.5.5",
+   "auditor_class": "B",
+   "classifier_class": "B",
+   "agree": true,
+   "pack_file": "k8s__clever-operator__0.5.5.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "hankoshell-operator",
+   "latest_version": "1.2.4",
+   "auditor_class": "clean",
+   "classifier_class": "clean",
+   "agree": true,
+   "pack_file": "k8s__hankoshell-operator__1.2.4.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "ack-lambda-controller",
+   "latest_version": "1.21.0",
+   "auditor_class": "AB",
+   "classifier_class": "AB",
+   "agree": true,
+   "pack_file": "k8s__ack-lambda-controller__1.21.0.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "ndb-operator",
+   "latest_version": "1.10.0",
+   "auditor_class": "A",
+   "classifier_class": "A",
+   "agree": true,
+   "pack_file": "k8s__ndb-operator__1.10.0.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "apollo-operator",
+   "latest_version": "1.0.1",
+   "auditor_class": "B",
+   "classifier_class": "B",
+   "agree": true,
+   "pack_file": "k8s__apollo-operator__1.0.1.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "openeverest",
+   "latest_version": "2.0.0-alpha.1",
+   "auditor_class": "clean",
+   "classifier_class": "clean",
+   "agree": true,
+   "pack_file": "k8s__openeverest__2.0.0-alpha.1.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "ack-ec2-controller",
+   "latest_version": "1.28.0",
+   "auditor_class": "AB",
+   "classifier_class": "AB",
+   "agree": true,
+   "pack_file": "k8s__ack-ec2-controller__1.28.0.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "pcc-operator",
+   "latest_version": "0.2.0",
+   "auditor_class": "A",
+   "classifier_class": "A",
+   "agree": true,
+   "pack_file": "k8s__pcc-operator__0.2.0.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "hermes-operator",
+   "latest_version": "0.2.0",
+   "auditor_class": "B",
+   "classifier_class": "B",
+   "agree": true,
+   "pack_file": "k8s__hermes-operator__0.2.0.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "gitlab-operator-kubernetes",
+   "latest_version": "3.7.0",
+   "auditor_class": "clean",
+   "classifier_class": "clean",
+   "agree": true,
+   "pack_file": "k8s__gitlab-operator-kubernetes__3.7.0.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "sematext",
+   "latest_version": "1.0.46",
+   "auditor_class": "AB",
+   "classifier_class": "AB",
+   "agree": true,
+   "pack_file": "k8s__sematext__1.0.46.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "external-secrets-operator",
+   "latest_version": "0.11.0",
+   "auditor_class": "A",
+   "classifier_class": "A",
+   "agree": true,
+   "pack_file": "k8s__external-secrets-operator__0.11.0.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "openclaw-operator",
+   "latest_version": "0.40.0",
+   "auditor_class": "B",
+   "classifier_class": "B",
+   "agree": true,
+   "pack_file": "k8s__openclaw-operator__0.40.0.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "strimzi-kafka-operator",
+   "latest_version": "1.4.0-0",
+   "auditor_class": "clean",
+   "classifier_class": "clean",
+   "agree": true,
+   "pack_file": "k8s__strimzi-kafka-operator__1.4.0-0.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "deployment-validation-operator",
+   "latest_version": "0.7.12",
+   "auditor_class": "AB",
+   "classifier_class": "AB",
+   "agree": true,
+   "pack_file": "k8s__deployment-validation-operator__0.7.12.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "project-quay-container-security-operator",
+   "latest_version": "1.0.6",
+   "auditor_class": "A",
+   "classifier_class": "A",
+   "agree": true,
+   "pack_file": "k8s__project-quay-container-security-operator__1.0.6.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "ibm-block-csi-operator-community",
+   "latest_version": "1.14.1",
+   "auditor_class": "B",
+   "classifier_class": "B",
+   "agree": true,
+   "pack_file": "k8s__ibm-block-csi-operator-community__1.14.1.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "community-kubevirt-hyperconverged",
+   "latest_version": "1.19.1",
+   "auditor_class": "clean",
+   "classifier_class": "clean",
+   "agree": true,
+   "pack_file": "k8s__community-kubevirt-hyperconverged__1.19.1.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "node-maintenance-operator",
+   "latest_version": "0.21.1",
+   "auditor_class": "AB",
+   "classifier_class": "AB",
+   "agree": true,
+   "pack_file": "k8s__node-maintenance-operator__0.21.1.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "etcd",
+   "latest_version": "0.9.4",
+   "auditor_class": "A",
+   "classifier_class": "A",
+   "agree": true,
+   "pack_file": "k8s__etcd__0.9.4.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "sosivio",
+   "latest_version": "2.1.0-158",
+   "auditor_class": "B",
+   "classifier_class": "B",
+   "agree": true,
+   "pack_file": "k8s__sosivio__2.1.0-158.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "kubedb-installer",
+   "latest_version": "2026.11.15",
+   "auditor_class": "clean",
+   "classifier_class": "clean",
+   "agree": true,
+   "pack_file": "k8s__kubedb-installer__2026.11.15.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "apicurio-api-controller",
+   "latest_version": "0.0.1",
+   "auditor_class": "AB",
+   "classifier_class": "AB",
+   "agree": true,
+   "pack_file": "k8s__apicurio-api-controller__0.0.1.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "argocd-operator",
+   "latest_version": "0.19.0",
+   "auditor_class": "A",
+   "classifier_class": "A",
+   "agree": true,
+   "pack_file": "k8s__argocd-operator__0.19.0.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "elastic-cloud-eck",
+   "latest_version": "3.6.0",
+   "auditor_class": "B",
+   "classifier_class": "B",
+   "agree": true,
+   "pack_file": "k8s__elastic-cloud-eck__3.6.0.yaml"
+  },
+  {
+   "repo": "k8s",
+   "operator": "instana-agent-operator",
+   "latest_version": "2.2.25",
+   "auditor_class": "clean",
+   "classifier_class": "clean",
+   "agree": true,
+   "pack_file": "k8s__instana-agent-operator__2.2.25.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "move2kube-operator",
+   "latest_version": "0.3.15",
+   "auditor_class": "AB",
+   "classifier_class": "AB",
+   "agree": true,
+   "pack_file": "prod__move2kube-operator__0.3.15.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "flux-operator",
+   "latest_version": "0.65.0",
+   "auditor_class": "A",
+   "classifier_class": "A",
+   "agree": true,
+   "pack_file": "prod__flux-operator__0.65.0.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "shiftwise-operator",
+   "latest_version": "1.0.14",
+   "auditor_class": "B",
+   "classifier_class": "B",
+   "agree": true,
+   "pack_file": "prod__shiftwise-operator__1.0.14.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "shellwarden-operator",
+   "latest_version": "0.1.3",
+   "auditor_class": "clean",
+   "classifier_class": "clean",
+   "agree": true,
+   "pack_file": "prod__shellwarden-operator__0.1.3.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "sap-commerce-operator",
+   "latest_version": "0.0.4",
+   "auditor_class": "AB",
+   "classifier_class": "AB",
+   "agree": true,
+   "pack_file": "prod__sap-commerce-operator__0.0.4.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "external-secrets-operator",
+   "latest_version": "0.11.0",
+   "auditor_class": "A",
+   "classifier_class": "A",
+   "agree": true,
+   "pack_file": "prod__external-secrets-operator__0.11.0.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "mirror-operator",
+   "latest_version": "0.1.9",
+   "auditor_class": "B",
+   "classifier_class": "B",
+   "agree": true,
+   "pack_file": "prod__mirror-operator__0.1.9.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "dotvirt-operator",
+   "latest_version": "0.2.6",
+   "auditor_class": "clean",
+   "classifier_class": "clean",
+   "agree": true,
+   "pack_file": "prod__dotvirt-operator__0.2.6.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "aerospike-kubernetes-operator",
+   "latest_version": "4.7.0",
+   "auditor_class": "AB",
+   "classifier_class": "AB",
+   "agree": true,
+   "pack_file": "prod__aerospike-kubernetes-operator__4.7.0.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "etcd",
+   "latest_version": "0.9.4",
+   "auditor_class": "A",
+   "classifier_class": "A",
+   "agree": true,
+   "pack_file": "prod__etcd__0.9.4.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "kubebrowser",
+   "latest_version": "0.1.1",
+   "auditor_class": "B",
+   "classifier_class": "B",
+   "agree": true,
+   "pack_file": "prod__kubebrowser__0.1.1.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "ruptura-operator",
+   "latest_version": "1.4.12",
+   "auditor_class": "clean",
+   "classifier_class": "clean",
+   "agree": true,
+   "pack_file": "prod__ruptura-operator__1.4.12.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "airflow-helm-operator",
+   "latest_version": "0.0.1",
+   "auditor_class": "AB",
+   "classifier_class": "AB",
+   "agree": true,
+   "pack_file": "prod__airflow-helm-operator__0.0.1.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "ibm-spectrum-scale-csi-operator",
+   "latest_version": "2.6.0",
+   "auditor_class": "A",
+   "classifier_class": "A",
+   "agree": true,
+   "pack_file": "prod__ibm-spectrum-scale-csi-operator__2.6.0.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "dx-delivery-operator",
+   "latest_version": "0.17.3",
+   "auditor_class": "B",
+   "classifier_class": "B",
+   "agree": true,
+   "pack_file": "prod__dx-delivery-operator__0.17.3.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "alloydb-omni-operator",
+   "latest_version": "1.9.0",
+   "auditor_class": "clean",
+   "classifier_class": "clean",
+   "agree": true,
+   "pack_file": "prod__alloydb-omni-operator__1.9.0.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "jumpstarter-operator",
+   "latest_version": "0.10.0-rc.4",
+   "auditor_class": "AB",
+   "classifier_class": "AB",
+   "agree": true,
+   "pack_file": "prod__jumpstarter-operator__0.10.0-rc.4.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "kubernaut-operator",
+   "latest_version": "1.5.12",
+   "auditor_class": "A",
+   "classifier_class": "A",
+   "agree": true,
+   "pack_file": "prod__kubernaut-operator__1.5.12.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "sosivio",
+   "latest_version": "2.1.0-158",
+   "auditor_class": "B",
+   "classifier_class": "B",
+   "agree": true,
+   "pack_file": "prod__sosivio__2.1.0-158.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "strimzi-kafka-operator",
+   "latest_version": "1.4.0-0",
+   "auditor_class": "clean",
+   "classifier_class": "clean",
+   "agree": true,
+   "pack_file": "prod__strimzi-kafka-operator__1.4.0-0.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "sailoperator",
+   "latest_version": "3.0.0-dp1",
+   "auditor_class": "AB",
+   "classifier_class": "AB",
+   "agree": true,
+   "pack_file": "prod__sailoperator__3.0.0-dp1.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "stolostron-engine",
+   "latest_version": "0.8.2",
+   "auditor_class": "A",
+   "classifier_class": "A",
+   "agree": true,
+   "pack_file": "prod__stolostron-engine__0.8.2.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "dash0-operator",
+   "latest_version": "0.167.0",
+   "auditor_class": "B",
+   "classifier_class": "B",
+   "agree": true,
+   "pack_file": "prod__dash0-operator__0.167.0.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "victoriametrics-operator",
+   "latest_version": "0.76.0",
+   "auditor_class": "clean",
+   "classifier_class": "clean",
+   "agree": true,
+   "pack_file": "prod__victoriametrics-operator__0.76.0.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "ack-opensearchserverless-controller",
+   "latest_version": "1.8.0",
+   "auditor_class": "AB",
+   "classifier_class": "AB",
+   "agree": true,
+   "pack_file": "prod__ack-opensearchserverless-controller__1.8.0.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "ndb-operator",
+   "latest_version": "1.10.0",
+   "auditor_class": "A",
+   "classifier_class": "A",
+   "agree": true,
+   "pack_file": "prod__ndb-operator__1.10.0.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "aibom-operator",
+   "latest_version": "1.5.0",
+   "auditor_class": "B",
+   "classifier_class": "B",
+   "agree": true,
+   "pack_file": "prod__aibom-operator__1.5.0.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "envoy-gateway-operator",
+   "latest_version": "0.1.1",
+   "auditor_class": "clean",
+   "classifier_class": "clean",
+   "agree": true,
+   "pack_file": "prod__envoy-gateway-operator__0.1.1.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "kepler-operator",
+   "latest_version": "0.25.0",
+   "auditor_class": "AB",
+   "classifier_class": "AB",
+   "agree": true,
+   "pack_file": "prod__kepler-operator__0.25.0.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "konveyor-operator",
+   "latest_version": "0.11.1",
+   "auditor_class": "A",
+   "classifier_class": "A",
+   "agree": true,
+   "pack_file": "prod__konveyor-operator__0.11.1.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "openshift-integration-operator",
+   "latest_version": "0.9.1",
+   "auditor_class": "B",
+   "classifier_class": "B",
+   "agree": true,
+   "pack_file": "prod__openshift-integration-operator__0.9.1.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "simplyblock-operator",
+   "latest_version": "26.3.0",
+   "auditor_class": "clean",
+   "classifier_class": "clean",
+   "agree": true,
+   "pack_file": "prod__simplyblock-operator__26.3.0.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "rabbitmq-single-active-consumer-operator",
+   "latest_version": "0.2.2",
+   "auditor_class": "AB",
+   "classifier_class": "AB",
+   "agree": true,
+   "pack_file": "prod__rabbitmq-single-active-consumer-operator__0.2.2.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "headscale-operator",
+   "latest_version": "0.1.1",
+   "auditor_class": "A",
+   "classifier_class": "A",
+   "agree": true,
+   "pack_file": "prod__headscale-operator__0.1.1.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "file-integrity-console-plugin",
+   "latest_version": "0.4.1",
+   "auditor_class": "B",
+   "classifier_class": "B",
+   "agree": true,
+   "pack_file": "prod__file-integrity-console-plugin__0.4.1.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "stackgres-community",
+   "latest_version": "1.19.8",
+   "auditor_class": "clean",
+   "classifier_class": "clean",
+   "agree": true,
+   "pack_file": "prod__stackgres-community__1.19.8.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "ack-cognitoidentityprovider-controller",
+   "latest_version": "1.11.0",
+   "auditor_class": "AB",
+   "classifier_class": "AB",
+   "agree": true,
+   "pack_file": "prod__ack-cognitoidentityprovider-controller__1.11.0.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "stolostron",
+   "latest_version": "0.8.2",
+   "auditor_class": "A",
+   "classifier_class": "A",
+   "agree": true,
+   "pack_file": "prod__stolostron__0.8.2.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "coherence-operator",
+   "latest_version": "3.5.7",
+   "auditor_class": "B",
+   "classifier_class": "B",
+   "agree": true,
+   "pack_file": "prod__coherence-operator__3.5.7.yaml"
+  },
+  {
+   "repo": "prod",
+   "operator": "koku-metrics-operator",
+   "latest_version": "4.6.0",
+   "auditor_class": "clean",
+   "classifier_class": "clean",
+   "agree": true,
+   "pack_file": "prod__koku-metrics-operator__4.6.0.yaml"
+  }
+ ]
+}
